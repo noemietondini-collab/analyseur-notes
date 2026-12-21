@@ -2,13 +2,25 @@
 public class Statistiques {
     private double somme = 0;
     private int effectif = 0;
+    private double min = 20;
+    private double max = 0;
 
     public void ajouter(double note) {
         somme += note;
         effectif++;
+        min = Math.min(min, note);
+        max = Math.max(max, note);
     }
 
     public double moyenne() {
         return somme / effectif;
+    }
+
+    public double minimum() {
+        return min;
+    }
+
+    public double maximum() {
+        return max;
     }
 }
