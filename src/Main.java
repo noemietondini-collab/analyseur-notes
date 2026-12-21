@@ -11,11 +11,6 @@ public class Main {
             s.ajouter(lireNote(i));
         }
         System.out.printf("Moyenne : %.2f%n", s.moyenne());
-        System.out.printf("Note minimale : %.2f%n", s.minimum());
-        System.out.printf("Note maximale : %.2f%n", s.maximum());
-        System.out.printf("Notes >= 10 : %d%n", s.nombreAdmis());
-        System.out.printf("Taux de reussite : %.1f %%%n", s.tauxReussite());
-        System.out.println("Mention : " + s.mention());
     }
 
     /** Lit une ligne ; arrête proprement le programme si la saisie est fermée. */
